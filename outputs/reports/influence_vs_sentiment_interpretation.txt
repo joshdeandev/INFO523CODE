@@ -1,0 +1,5 @@
+Influence vs. sentiment (users with <3 own posts excluded)
+in_degree: Pearson r=0.115 (p=0.3820, not significant); Spearman r=0.135 (p=0.3038)
+out_degree: Pearson r=0.098 (p=0.4558, not significant); Spearman r=-0.038 (p=0.7713)
+pagerank: Pearson r=0.075 (p=0.5680, not significant); Spearman r=0.098 (p=0.4580)
+betweenness: Pearson r=0.122 (p=0.3533, not significant); Spearman r=0.296 (p=0.0215)

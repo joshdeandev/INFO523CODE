@@ -1,0 +1,13 @@
+Classifier: LogReg on TF-IDF(1-2grams) + metadata
+Label source: TF-IDF lexicon refinement of VADER bootstrap
+CV macro-F1 scores: {'LogReg': np.float64(0.7488148669861592), 'LinearSVC': np.float64(0.7525534682880347), 'MultinomialNB': np.float64(0.7224124070376462)}
+
+              precision    recall  f1-score   support
+
+    Negative       0.78      0.79      0.78       484
+     Neutral       0.62      0.63      0.63       484
+    Positive       0.83      0.80      0.81       498
+
+    accuracy                           0.74      1466
+   macro avg       0.74      0.74      0.74      1466
+weighted avg       0.74      0.74      0.74      1466
